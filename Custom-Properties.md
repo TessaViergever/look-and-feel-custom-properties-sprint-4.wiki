@@ -1,6 +1,6 @@
 Custom properties toegepast:
 
-'''
+```CSS
 :root {
     --color-white: white;
     --color-blue: rgb(49, 39, 113);
@@ -20,7 +20,7 @@ Custom properties toegepast:
    color: var(--color-blue);
    font-family: Arial, Helvetica, sans-serif;
  }
-'''
+```
 
 Custom properties gedefinieerd voor kleuren die overal moeten worden toegepast. In de body wordt de kleur van het font (blauw) toegepast.
 Op deze manier kun je waardes die overal toegepast moeten worden op 1 plek definieren en in een keer aanpassen  (in plaats van op ieder element apart in CSS).
